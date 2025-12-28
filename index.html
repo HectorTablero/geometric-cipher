@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- This demo was generated with AI to help understand the geometric cipher -->
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Geometric Cipher Demo</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Geometric Cipher</h1>
+            </header>
+
+            <div class="content">
+                <div class="controls-section">
+                    <div class="mode-selector">
+                        <button id="encryptBtn" class="mode-btn active">Encrypt</button>
+                        <button id="decryptBtn" class="mode-btn">Decrypt</button>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="inputText">Input Text:</label>
+                        <textarea id="inputText" rows="3" placeholder="Enter text here..."></textarea>
+                    </div>
+
+                    <div class="parameters">
+                        <div class="param-row">
+                            <div class="param">
+                                <label for="shape">Shape (sides):</label>
+                                <input type="number" id="shape" value="5" min="3" max="12" />
+                            </div>
+                            <div class="param">
+                                <label for="startingPos">Starting Position:</label>
+                                <input type="number" id="startingPos" value="0" min="0" max="11" />
+                            </div>
+                        </div>
+
+                        <div class="param-row">
+                            <div class="param checkbox-param">
+                                <input type="checkbox" id="clockwise" checked />
+                                <label for="clockwise">Clockwise</label>
+                            </div>
+                            <div class="param checkbox-param">
+                                <input type="checkbox" id="turnLeft" checked />
+                                <label for="turnLeft">Turn Left</label>
+                            </div>
+                            <div class="param checkbox-param">
+                                <input type="checkbox" id="useCipher" />
+                                <label for="useCipher">Use Caesar Cipher</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="output-group">
+                        <label for="outputText">Output:</label>
+                        <textarea id="outputText" rows="3" readonly></textarea>
+                        <button id="copyBtn" class="copy-btn">Copy</button>
+                    </div>
+
+                    <div class="info-section" id="decipherInfo" style="display: none">
+                        <div class="info-item">
+                            <label>Before Final Decipher:</label>
+                            <div id="beforeDecipher" class="info-display"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="visualization-section">
+                    <h3>Visualization</h3>
+                    <canvas id="canvas" width="600" height="600"></canvas>
+                    <div class="viz-controls">
+                        <button id="zoomInBtn">Zoom In</button>
+                        <button id="zoomOutBtn">Zoom Out</button>
+                        <button id="resetZoomBtn">Reset View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
